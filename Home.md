@@ -1,6 +1,6 @@
 ## Intro
 
-Welcome to the wiki for the course [_Social data analysis and visualization_ (02806)](https://kurser.dtu.dk/course/2022-2023/02806) offered by the [Technical University of Denmark](http://www.dtu.dk). This is the main page, where you can access the weekly exercises. If you take a look in the side-bar, you can read about the administrative details (including a very useful course overview), assignments, books, and more.
+Welcome to the wiki for the course [_Social data analysis and visualization_ (02806)](https://kurser.dtu.dk/course/2023-2024/02806) offered by the [Technical University of Denmark](http://www.dtu.dk). This is the main page, where you can access the weekly exercises. If you take a look in the side-bar, you can read about the administrative details (including a very useful course overview), assignments, books, and more.
 
 The class is taught flipped classroom style, where the the lecture and homework elements of a course are reversed. You'll be able to view short video lectures before (or during) the class session, so in-class time can be devoted to exercises, projects, or discussions. Check out the first lecture to learn more.
 
@@ -15,7 +15,7 @@ You should use [Peergrade](https://app.peergrade.io/courses) to submit your assi
 
 ## Lectures
 
-* **[Before week 1: Info.](https://github.com/suneman/socialdata2023/blob/main/lectures/How_To_Take_This_Class.ipynb)** Take a look at this page before you do anything. This class most likely works a little bit differently from other classes you've taken. The notebook explains pretty much everything - the rest will be explained during the lectures.
+* **[Before week 1: Info.]()** Take a look at this page before you do anything. This class most likely works a little bit differently from other classes you've taken. The notebook explains pretty much everything - the rest will be explained during the lectures.
 
 * **[Before week 1: Python BootCamp.]()** Python is the key tool we use in this class. If you don't feel 100% ready this notebook offers a quick refresher course. You will learn about installing python, about `jupyter notebooks`. By the end of this thing, you'll know enough to get going with the course.
 
