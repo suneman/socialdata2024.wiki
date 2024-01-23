@@ -12,7 +12,7 @@ The lectures in this class run over 8 weeks. Each week, we will post a number of
 * It is possible to have fewer than 3 group members, but **we judge all reports the same**, so being 3 in a group decreases the amount of writing you have to do.
 
 ## Formalia regarding Assignments
-*We will be grading your .ipynb file, it should be uploaded via http://peergrade.io/*
+*We will be grading your .ipynb file, it should be uploaded via [probably DTU Learn]*
 
 * For the delivery:
 
