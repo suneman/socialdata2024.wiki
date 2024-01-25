@@ -29,4 +29,4 @@ You should use [Peergrade](https://app.peergrade.io/courses) to submit your assi
 * **[Week 1: Introduction.](https://github.com/suneman/socialdata2024/blob/main/lectures/Week1.ipynb)** This week is all about getting started. It's a light load, since we want everyone to get a good start, especially if you're not a Python Ninja, just yet. Thus, there's room for prep, making sure you're all on top of Python, etc. 
 
     * Reading: We'll be looking into crime patterns. You may optionally take a look at [this article](https://www.science.org/content/article/can-predictive-policing-prevent-crime-it-happens) from Science Magazine to get a bit deeper sense of the topic.
-    * **Note**: To run the notebook you first need to [download it](https://stackoverflow.com/questions/45622602/how-to-save-jupyter-notebooks-from-github).
+    * **Note**: To run a notebook you first need to [download it](https://stackoverflow.com/questions/45622602/how-to-save-jupyter-notebooks-from-github).
