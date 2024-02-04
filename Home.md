@@ -30,3 +30,9 @@ You should use [Peergrade](https://app.peergrade.io/courses) to submit your assi
 
     * Reading: We'll be looking into crime patterns. You may optionally take a look at [this article](https://www.science.org/content/article/can-predictive-policing-prevent-crime-it-happens) from Science Magazine to get a bit deeper sense of the topic.
     * **Note**: To run a notebook you first need to [download it](https://stackoverflow.com/questions/45622602/how-to-save-jupyter-notebooks-from-github).
+
+* **[Before week 2: Info on Assignments and Final Project](https://github.com/suneman/socialdata2023/blob/main/lectures/Assignments_And_Final_Project.ipynb)**. Here's a quick informational video on how we run the assignments and the final project.
+
+* **[Week 2: Let the data science begin.](https://nbviewer.org/github/suneman/socialdata2024/blob/main/lectures/Week2.ipynb)** Ok. So now that everyone's up to speed with Python, we'll start with a little intro on data visualization while continuing the analysis of the data that we downloaded last week. You'll learn that just calculating simple distributions (and conditional distributions) can teach you A LOT about a dataset. 
+    
+    * Reading: No reading this week. Just fun with coding.
