@@ -6,7 +6,7 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 Practical Info:
  * **Class location**: Building 306, Auditorium 032
- * **Timing**: Classes start Tuesdays at 9:00, first lecture on January 30th
+ * **Timing**: Classes start Tuesdays at 9:00
  * **Equipment**: You will need *a laptop work on* and *headphones*.
 
 <!---
