@@ -8,6 +8,7 @@ Practical Info:
  * **Class location**: Building 306, Auditorium 032
  * **Timing**: Classes start Tuesdays at 9:00
  * **Equipment**: You will need *a laptop work on* and *headphones*.
+ * **Communication**: Is via Teams, you can find a link to the Teams space on DTU Learn.
 
 <!---
 ## Assignments
