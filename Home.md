@@ -36,3 +36,7 @@ You should use [Peergrade](https://app.peergrade.io/courses) to submit your assi
 * **[Week 2: Let the data science begin.](https://nbviewer.org/github/suneman/socialdata2024/blob/main/lectures/Week2.ipynb)** Ok. So now that everyone's up to speed with Python, we'll start with a little intro on data visualization while continuing the analysis of the data that we downloaded last week. You'll learn that just calculating simple distributions (and conditional distributions) can teach you A LOT about a dataset. 
     
     * Reading: No reading this week. Just fun with coding.
+
+* **[Week 3: Plotting single variable data.](https://github.com/suneman/socialdata2024/blob/main/lectures/Week3.ipynb)** This week we go deeper with the dataviz lectures. We'll also start reading independently and learn about the many different ways you can visualize just a single variable. Finally, we'll have some fun plotting data on a map.
+
+    * Reading: Data Analysis with Open Source Tools Chapter 2. To find the text, go to the Teams space and look in `Files/Week2`.
