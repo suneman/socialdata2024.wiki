@@ -10,7 +10,7 @@ The lectures in this class run over 8 weeks. Each week, we will post a number of
 * It's preferred that you can work in the same groups throughout the semester.
 * All group members should be familiar with every aspect of the assignment. That means, that you can split up the writing, etc., but everyone in the group should be able to solve every exercise. If there's an exercise that you can't solve, talk to your fellow group members, the professor, or one of the TAs about how it's done ... otherwise, you will be missing out.
 * It is possible to have fewer than 3 group members, but **we judge all reports the same**, so being 3 in a group decreases the amount of writing you have to do.
-* <font color=red>Remember to write a section at the end of the report specifying the contributions of the various group members.</font>
+* **Remember to write a final section at the end of the report specifying the contributions of the various group members.** I recommend calling that section "Contributions".
 
 ## Formalia regarding Assignments
 *We will be grading your .ipynb file, it should be uploaded via [probably DTU Learn]*
