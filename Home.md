@@ -10,14 +10,15 @@ Practical Info:
  * **Equipment**: You will need *a laptop work on* and *headphones*.
  * **Communication**: Is via Teams, you can find a link to the Teams space on DTU Learn.
 
-<!---
+
 ## Assignments
 
-You should use [Peergrade](https://app.peergrade.io/courses) to submit your assignments and review others. You can see how to sign up on our class Slack-channel. 
+You should use DTU Learn to submit your assignments. 
 
-* Get **[Assignment 1 here](https://github.com/suneman/socialdata2023/blob/main/assignments/Assignment1.ipynb)**. 
-* Get **[Assignment 2 here](https://github.com/suneman/socialdata2023/blob/main/assignments/Assignment2.ipynb)**. For details on deadlines, etc, check out the [course overview](https://github.com/suneman/socialdata2023/wiki/Course-Overview).
---->
+* Get **[Assignment 1 here](https://github.com/suneman/socialdata2024/blob/main/assignments/Assignment1.ipynb)**. 
+
+For details on deadlines, etc, check out the [course overview](https://github.com/suneman/socialdata2023/wiki/Course-Overview).
+
 
 ## Lectures
 
