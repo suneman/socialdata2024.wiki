@@ -16,9 +16,9 @@ The lectures in this class run over 8 weeks. Each week, we will post a number of
 
 * For the delivery:
 
-> 1. make sure that your code runs and renders all images, prints, etc. before you save your file and upload. We recommend restarting the kernel >under 'Kernel' and then clicking Cell --> Run all before uploading.
+> 1. make sure that your code runs and renders all images, prints, etc. before you save your file and upload. We recommend restarting the kernel >under 'Kernel' and then clicking `Cell` --> `Run all` and making sure everything looks OK before uploading.
 > 2. Opt in to a group on DTU Learn
-> 3. Hand in via DTU Learn
+> 3. Hand in as a group via DTU Learn
 
 Some useful tips:
 
