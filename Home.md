@@ -46,4 +46,8 @@ For details on deadlines, etc, check out the [course overview](https://github.co
 * **[Week 4: Heatmaps and data errors](https://github.com/suneman/socialdata2024/blob/main/lectures/Week4.ipynb)**. GeoSpatial data is a very important category, so this week we dig deeper with options for visualizing that data-type. Including strategies for making little movies. We also have a small exercise to talk about errors in the data, which draws on some of the work we've done in previous weeks. I hope you enjoy todays relatively light load. 
 
     * Reading I. Read through the following tutorial How to: Folium for maps, heatmaps & time data. Get it **[here](https://www.kaggle.com/daveianhickey/how-to-folium-for-maps-heatmaps-time-data)**
-    * Reading II (Optional) There are also some nice tricks in Spatial Visualizations and Analysis in Python with Folium. Read it **[here](https://towardsdatascience.com/data-101s-spatial-visualizations-and-analysis-in-python-with-folium-39730da2adf)** if you'd like, otherwise it should be safe to skip: 
+    * Reading II (Optional) There are also some nice tricks in Spatial Visualizations and Analysis in Python with Folium. Read it **[here](https://towardsdatascience.com/data-101s-spatial-visualizations-and-analysis-in-python-with-folium-39730da2adf)** if you'd like, otherwise it should be safe to skip:.
+
+* **[Week 5: More plotting, linear regression.](https://github.com/suneman/socialdata2024/blob/main/lectures/Week5.ipynb)**. This lecture features an exploration of data with two variables, something which we have read about (see below). Then we do logarithmic plots and have lots of fun with linear regression, and its associated math.
+
+    * Reading: DAOST Chapter 3. It's on Teams in the `Files` tab.
