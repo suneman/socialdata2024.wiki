@@ -17,7 +17,7 @@ You should use DTU Learn to submit your assignments.
 
 * Get **[Assignment 1 here](https://github.com/suneman/socialdata2024/blob/main/assignments/Assignment1.ipynb)**. 
 
-For details on deadlines, etc, check out the [course overview](https://github.com/suneman/socialdata2023/wiki/Course-Overview).
+For details on deadlines, etc, check out the [course overview](https://github.com/suneman/socialdata2024/wiki/Course-Overview).
 
 
 ## Lectures
