@@ -52,6 +52,6 @@ For details on deadlines, etc, check out the [course overview](https://github.co
 
     * Reading: DAOST Chapter 3. It's on Teams in the `Files` tab.
 
-* **[Week 6: Interactive plotting.](https://github.com/suneman/socialdata2024/blob/main/lectures/Week6.ipynb)**. This main point of this lecture is to get started with interactive plotting. We also do another lecture on visualization with the same theme + read a little bit on *narrative* data visualization.
+* **[Week 6: Interactive plotting](https://github.com/suneman/socialdata2024/blob/main/lectures/Week6.ipynb)**. The main point of this lecture is to get started with interactive plotting. We also do another lecture on visualization with the same theme + read a little bit on *narrative* data visualization.
 
    * Reading: [Narrative Visualization: Telling Stories with Data](http://vis.stanford.edu/files/2010-Narrative-InfoVis.pdf), section 1-3. This paper is by Edward Segel and Jeffrey
