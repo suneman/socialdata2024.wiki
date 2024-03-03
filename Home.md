@@ -51,3 +51,7 @@ For details on deadlines, etc, check out the [course overview](https://github.co
 * **[Week 5: More plotting, linear regression.](https://github.com/suneman/socialdata2024/blob/main/lectures/Week5.ipynb)**. This lecture features an exploration of data with two variables, something which we have read about (see below). Then we do logarithmic plots and have lots of fun with linear regression, and its associated math.
 
     * Reading: DAOST Chapter 3. It's on Teams in the `Files` tab.
+
+* **[Week 6: Interactive plotting.](https://github.com/suneman/socialdata2024/blob/main/lectures/Week6.ipynb)**. This main point of this lecture is to get started with interactive plotting. We also do another lecture on visualization with the same theme + read a little bit on *narrative* data visualization.
+
+   * Reading: [Narrative Visualization: Telling Stories with Data](http://vis.stanford.edu/files/2010-Narrative-InfoVis.pdf), section 1-3. This paper is by Edward Segel and Jeffrey
