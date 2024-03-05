@@ -9,7 +9,7 @@ Watch a video overview of the project here
 
 <!---
 [![Video](https://img.youtube.com/vi/cynJeZN9vvM/0.jpg)](https://www.youtube.com/watch?v=cynJeZN9vvM)
--->
+--->
 
 Now let's get down to business with more details in writing. This year there are two options
 
@@ -33,12 +33,9 @@ For inspiration for what to do with data like this, I recommend you sit down and
 * Data analysis and understanding, then
 * Using narrative data viz to communicate what you're learned.
 
-### Option 2: COVID-19 data
-We're all thinking about it. Corona virus. There is lots of open data about it. Your visualizations might help the world. So ***of course*** you can also work on any aspect of data associated with COVID-19. And it's a natural thing to combine this with city data in many cases.
-
 ## Project Assignment A 
 
-The first part of the final project is an **2 minute movie**, which should explain the central idea/concept that you will investigate in your final project. You're making the movie so that the TAs and I can give you feedback, and so that other groups can steal your ideas (and you can steal ideas from them). The movie must contain the following
+The first part of the final project is an **1 minute movie**, which should explain the central idea/concept that you will investigate in your final project. You're making the movie so that the TAs and I can give you feedback, and so that other groups can steal your ideas (and you can steal ideas from them). The movie must contain the following
 
 * An explanation of the central idea behind your final project (what is the idea? which datasets do you need to explore the idea?, why is it interesting?)
 * A mock up of the visualization that you wish to build. (Anything is fine here. Pen and paper, MS Paint, Inkscape, D3, anything.). 
