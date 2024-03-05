@@ -5,9 +5,11 @@ This page contains information about the final project.
 
 The point of the Project Assignments is to try out the skills you've learned in the course on your own dataset. 
 
-Watch a video overview of the project here
+
 
 <!---
+Watch a video overview of the project here
+
 [![Video](https://img.youtube.com/vi/cynJeZN9vvM/0.jpg)](https://www.youtube.com/watch?v=cynJeZN9vvM)
 --->
 
@@ -28,8 +30,9 @@ For inspiration for what to do with data like this, I recommend you sit down and
 
 **Check out [**this podcast**](http://datastori.es/66-iquantnyc/) for inspiration**. It's a 40 minute listen, but well worth your time. After listening to this I predict that you'll be brimming with ideas for what to start working on. (Or at least have an idea of where to get started).
 
+**2024, the year of absolute freedom**. This year, however, I'm letting you guys free to also look beyond City data and analyze *any dataset you please*. If you don't have any ideas, go with the tried and safe city data. Lots of cool stuff to do there. But if you have something you're passionate about (like Bruce Springsteen, Vintage Candy Wrappers, or Global Warming), feel free to build a visualization around that.
 
-**Summary of Overview**: The overall idea is to take a deep dive into some aspect of a city dataset and try to understand that data using the tools you've learned in this class. Once you understand the data, you should tell the story of what you've found on your own website using D3 visualizations (and whichever other tools you need). So it's not just cool data viz, it's:
+**Summary of Overview**: The overall idea is to take a deep dive into some aspect of a city dataset and try to understand that data using the tools you've learned in this class. Once you understand the data, you should tell the story of what you've found on your own website using classic and interactive visualizations (and whichever other tools you need). So it's not just cool data viz, it's:
 * Data analysis and understanding, then
 * Using narrative data viz to communicate what you're learned.
 
@@ -38,7 +41,7 @@ For inspiration for what to do with data like this, I recommend you sit down and
 The first part of the final project is an **1 minute movie**, which should explain the central idea/concept that you will investigate in your final project. You're making the movie so that the TAs and I can give you feedback, and so that other groups can steal your ideas (and you can steal ideas from them). The movie must contain the following
 
 * An explanation of the central idea behind your final project (what is the idea? which datasets do you need to explore the idea?, why is it interesting?)
-* A mock up of the visualization that you wish to build. (Anything is fine here. Pen and paper, MS Paint, Inkscape, D3, anything.). 
+* A mock up of the visualization that you wish to build. (Anything is fine here. Pen and paper, MS Paint, Inkscape, anything, MidJourney, you name it). 
 * Make sure you answer the questions
   - What genre is it? (for *Genres*, see section 4.3 of the Segel and Heer paper)
   - Why is that genre right for telling the story you want to communicate with the data
@@ -51,9 +54,9 @@ The first part of the final project is an **1 minute movie**, which should expla
 
 But other than that, there are no constraints. And we do appreciate funny/inventive/beautiful movies, although the academic content is most important. Note that we'll display the movie to the entire class.
 
-(The maximum length is 2 minutes, but its OK if the movie is shorter.)
+(The maximum length is 1 minutes, but its OK if the movie is shorter.)
 
-> Handing in the assignment: Simply upload your video to [youtube](http://youtube.com/) or another video hosting site (the higher the resolution the better) and submit the link to [peergrade](http://peergrade.io/).
+> Handing in the assignment: Simply upload your video to [youtube](http://youtube.com/) or another video hosting site (the higher the resolution the better) and submit the link via DTU Learn.
 > 
 
 
