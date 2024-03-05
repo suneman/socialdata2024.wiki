@@ -40,17 +40,18 @@ For inspiration for what to do with data like this, I recommend you sit down and
 
 The first part of the final project is an **1 minute movie**, which should explain the central idea/concept that you will investigate in your final project. You're making the movie so that the TAs and I can give you feedback, and so that other groups can steal your ideas (and you can steal ideas from them). The movie must contain the following
 
-* An explanation of the central idea behind your final project (what is the idea? which datasets do you need to explore the idea?, why is it interesting?)
-* A mock up of the visualization that you wish to build. (Anything is fine here. Pen and paper, MS Paint, Inkscape, anything, MidJourney, you name it). 
+* An explanation of the central idea behind your final project, e.g. think about questions such as
+  - What is the idea? 
+  - Which datasets do you need to explore the idea?,
+  - Why is it interesting?
+* A mock up of the visualization that you wish to build. (Anything is fine here. Pen and paper, MS Paint, Inkscape, D3, Midjourney (or any other LLM), anything is OK). 
 * Make sure you answer the questions
   - What genre is it? (for *Genres*, see section 4.3 of the Segel and Heer paper)
   - Why is that genre right for telling the story you want to communicate with the data
-* An outline on the elements you'll need to get to your goal. 
-* The implementation plan. 
 * A walk-through of your preliminary data-analysis, addressing
   - What is the total size of your data? (MB, number of rows, number of variables, etc)
   - What are other properties? (What is the date range? Is is it geo-data?, then a quick plot of locations, etc.)
-  - Show the fundamental distributions of the data (similar to the work we did on SF crime data for lecture 3)
+  - Show the fundamental distributions of the data (similar to the work we did on SF crime data)
 
 But other than that, there are no constraints. And we do appreciate funny/inventive/beautiful movies, although the academic content is most important. Note that we'll display the movie to the entire class.
 
