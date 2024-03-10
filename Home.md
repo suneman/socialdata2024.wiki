@@ -56,6 +56,6 @@ For details on deadlines, etc, check out the [course overview](https://github.co
 
    * Reading: [Narrative Visualization: Telling Stories with Data](http://vis.stanford.edu/files/2010-Narrative-InfoVis.pdf), section 1-3. This paper is by Edward Segel and Jeffrey
 
-* **[Week 7: Setting up a website for dataviz.](https://github.com/suneman/socialdata2023/blob/main/lectures/Week7.ipynb)**. For the final project you'll need a website to display your visualizations. Recently, I've started to let you work on creating the website as part of the course.
+* **[Week 7: Setting up a website for dataviz](https://github.com/suneman/socialdata2024/blob/main/lectures/Week7.ipynb)**. For the final project you'll need a website to display your visualizations. Recently, I've started to let you work on creating the website as part of the course.
 
-  * Reading: There's actually a fair amount of documentation to wrap your brains around, but it's spread out across [the instructions inside the lecture itself](https://github.com/suneman/socialdata2023/blob/main/lectures/Week7.ipynb). So my recommendation is simply to get started on the website creation.
+  * Reading: There's actually a fair amount of documentation to wrap your brains around, but it's spread out across [the instructions inside the lecture itself](https://github.com/suneman/socialdata2024/blob/main/lectures/Week7.ipynb). So my recommendation is simply to get started on the website creation.
