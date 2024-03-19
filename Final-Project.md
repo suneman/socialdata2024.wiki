@@ -29,7 +29,7 @@ For inspiration for what to do with data like this, I recommend you sit down and
 
 **Check out [**this podcast**](http://datastori.es/66-iquantnyc/) for inspiration**. It's a 40 minute listen, but well worth your time. After listening to this I predict that you'll be brimming with ideas for what to start working on. (Or at least have an idea of where to get started).
 
-**2024, the year of absolute freedom**. This year, however, I'm letting you guys free to also look beyond City data and analyze *any dataset you please*. If you don't have any ideas, go with the tried and safe city data. Lots of cool stuff to do there. But if you have something you're passionate about (like Bruce Springsteen, Vintage Candy Wrappers, or Global Warming), feel free to build a visualization around that.
+**2024, the year of absolute freedom**. This year, however, I'm letting you guys free to also look beyond City data and analyze *any dataset you please*. If you don't have any ideas, go with the tried and safe city data. Lots of cool stuff to do there. But if you have something you're passionate about (like Bruce Springsteen, Vintage Candy Wrappers, or Global Warming), feel free to build a visualization around that. You may find inspiration in [Jim Bagrow's List of Cool Datasets / APIs](https://bagrow.com/dsv/datasets.html).
 
 **Summary of Overview**: The overall idea is to take a deep dive into some aspect of a city dataset and try to understand that data using the tools you've learned in this class. Once you understand the data, you should tell the story of what you've found on your own website using classic and interactive visualizations (and whichever other tools you need). So it's not just cool data viz, it's:
 * Data analysis and understanding, then
