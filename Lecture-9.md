@@ -9,5 +9,14 @@ The final benefit from this exercise is that we make sure that you get started t
 
 **BUT: Because we are so many students, ***we don't have time to watch the movies and get you all feedback***. Thus have to try something new for this year.**
 
-In order to have time to watch the videos, you'll need to 
+In order to have time to watch the videos, 
+* We will split the class into three groups, 
+* We meet at 9am as usual
+* Showing up is necessary to get feedback
+  - Group 1 will be in the original auditorium
+  - Group 2 will be in room B358, 062
+  - Group 3 will be in room B358, 063
+* The main feedback will be provided by the TAs, 2 TAs per group.
+* I will visit all 3 classrooms and give one hour of feedback per group. The order of how I visit each group is secret.
 
+As noted above, we're doing this because there is no way I can give feedback to 80+ videos in one session, so we have to go parallel. But I think this new solution will be pretty great. This way there's much more time for feedback for each group. And the BIG sessions we've had in previous years also tend to get a bit repetitive (as in, by the end, I end up saying the same things again and again).
