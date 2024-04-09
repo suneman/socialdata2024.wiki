@@ -1,6 +1,6 @@
 Recall that the purpose of **Lecture 9** is to give you feedback on the first part of the [Final Project](https://github.com/suneman/socialdata2024/wiki/Final-Project), the short movie presentation of your idea (full details [here](https://github.com/suneman/socialdata2024/wiki/Final-Project)).
 
-> As is hopefully clear from the [course overview](https://github.com/suneman/socialdata2024/wiki/Course-Overview), **Lecture 9 takes place on April 16th, 2024**.
+As is (hopefully) clear from the [course overview](https://github.com/suneman/socialdata2024/wiki/Course-Overview), <mark>**Lecture 9 takes place on April 16th, 2024**.</mark>
 
 The way that this usually happens is that we all meet in the auditorium and watch your 1 minute movies. During that time you
 * See what the other groups are doing and can gain inspiration from their ideas
