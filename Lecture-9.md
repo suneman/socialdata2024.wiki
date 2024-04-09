@@ -10,12 +10,12 @@ The final benefit from this exercise is that we make sure that you get started t
 **BUT: Because we are so many students, ***we don't have time to watch the movies and get you all feedback***. Thus have to try something new for this year.**
 
 In order to have time to watch the videos, 
-* We will split the class into three groups, 
+* We will split the class into three sub-classes (each consisting of 1/3 of all the groups, we'll just divide you up based on your ProjectGroup number on DTU Learn), 
 * We meet at 9am as usual
 * Showing up is necessary to get feedback
-  - Group 1 will be in the original auditorium
-  - Group 2 will be in room B358, 062
-  - Group 3 will be in room B358, 063
+  - Sub-class 1 will be in the original auditorium
+  - Sub-class 2 will be in room B358, 062
+  - Sub-class 3 will be in room B358, 063
 * The main feedback will be provided by the TAs, 2 TAs per group.
 * I will visit all 3 classrooms and give one hour of feedback per group. The order of how I visit each group is secret.
 
