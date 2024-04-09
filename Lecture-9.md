@@ -10,7 +10,7 @@ The final benefit from this exercise is that we make sure that you get started t
 **BUT: Because we are so many students, ***we don't have time to watch the movies and get you all feedback***. Thus have to try something new for this year.**
 
 In order to have time to watch the videos, 
-* We will split the class into three sub-classes (each consisting of 1/3 of all the groups, we'll just divide you up based on your ProjectGroup number on DTU Learn), 
+* We will split the class into three sub-classes (each consisting of 1/3 of all the groups), 
 * We meet at 9am as usual
 * Showing up is necessary to get feedback
   - Sub-class 1 will be in the original auditorium
@@ -21,4 +21,6 @@ In order to have time to watch the videos,
 
 As noted above, we're doing this because there is no way I can give feedback to 80+ videos in one session, so we have to go parallel. But I think this new solution will be pretty great. This way there's much more time for feedback for each group. And the BIG sessions we've had in previous years also tend to get a bit repetitive (as in, by the end, I end up saying the same things again and again).
 
-**Important Note**: You will need to sign up for new Project Assignment A groups for this on DTU Learn. I will send a separate message about this on Teams.
+**Important Notes**: 
+* You will need to sign up for new FinalProject groups for this on DTU Learn. I will send a separate message about this on Teams.
+* The sub-classes will be based on your FinalProject group IDs, so the first 1/3 will be the Sub-class 1, and so on.
