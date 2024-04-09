@@ -21,4 +21,4 @@ In order to have time to watch the videos,
 
 As noted above, we're doing this because there is no way I can give feedback to 80+ videos in one session, so we have to go parallel. But I think this new solution will be pretty great. This way there's much more time for feedback for each group. And the BIG sessions we've had in previous years also tend to get a bit repetitive (as in, by the end, I end up saying the same things again and again).
 
-Note: We need to form new Project Assignment A groups for this on DTU Learn. I will send a separate message about this on Teams.
+**Important Note**: You will need to sign up for new Project Assignment A groups for this on DTU Learn. I will send a separate message about this on Teams.
