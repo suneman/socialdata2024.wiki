@@ -17,7 +17,7 @@ In order to have time to watch the videos,
   - Sub-class 2 will be in room B358, 062
   - Sub-class 3 will be in room B358, 063
 * The main feedback will be provided by the TAs, 2 TAs per group.
-* I will visit all 3 classrooms and give one hour of feedback per group. The order of how I visit each group is secret.
+* I will visit all 3 classrooms and give one hour of feedback per sub-class. The order of how I visit each group is secret.
 
 As noted above, we're doing this because there is no way I can give feedback to 80+ videos in one session, so we have to go parallel. But I think this new solution will be pretty great. This way there's much more time for feedback for each group. And the BIG sessions we've had in previous years also tend to get a bit repetitive (as in, by the end, I end up saying the same things again and again).
 
